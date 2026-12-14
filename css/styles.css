@@ -8,13 +8,14 @@ body {
     color: black;
     font-family: "Courier New", Courier, monospace;
 }
-#bg {
+canvas {
     position: fixed;
     top: 0;
     left: 0;
     width: 100vw;
     height: 100vh;
     display: block;
+    background-color: white;
     z-index: -1;
 }
 h1, h2, h3 {
@@ -53,14 +54,20 @@ a:hover {
 .title {
     font-size: clamp(34px, 8vw, 50px);
     font-weight: 700;
-    margin: 20px 0 0;
+    margin: 20px 0 8px;
+}
+.title-band {
+    height: 40px;
+    margin: -35px 0 20px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
 }
 .underline {
     border: none;
     border-top: 3px solid #000;
     border-radius: 2px;
     width: 50px;
-    margin: 15px 0 0 20px;
+    margin: -10px 0 16px 20px;
 }
 
 /* Project cards */
@@ -71,10 +78,6 @@ a:hover {
     border-radius: 10px;
 }
 summary {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
     cursor: pointer;
     user-select: none;
     -webkit-user-select: none;
@@ -82,14 +85,6 @@ summary {
 }
 summary::-webkit-details-marker {
     display: none;
-}
-summary::after {
-    content: "▸";
-    font-size: 18px;
-    transition: transform 0.2s ease;
-}
-details[open] > summary::after {
-    transform: rotate(90deg);
 }
 summary:hover h3 {
     color: #c30010;
@@ -110,6 +105,25 @@ summary:focus-visible,
     padding: 20px 0;
     background: linear-gradient(to bottom, #e2e2e2 0%, #f2f2f2 75%);
     border-radius: 10px;
+    /* Keep the horizontal scrollbar visible whenever the strip overflows. */
+    scrollbar-width: auto;
+}
+.project-images::-webkit-scrollbar {
+    -webkit-appearance: none;
+    height: 10px;
+}
+.project-images::-webkit-scrollbar-track {
+    background: #e2e2e2;
+}
+.project-images::-webkit-scrollbar-thumb {
+    background: #999;
+}
+.project-images::-webkit-scrollbar-track,
+.project-images::-webkit-scrollbar-thumb {
+    border-radius: 5px;
+}
+.project-images::-webkit-scrollbar-thumb:hover {
+    background: #777;
 }
 .image-button {
     display: inline-block;
@@ -132,25 +146,23 @@ summary:focus-visible,
 .tag-container {
     display: inline-block;
 }
-.tag {
-    font-size: 12px;
+.tag,
+.code-link {
     display: inline-block;
     padding: 5px 10px;
-    border-radius: 8px;
     margin-top: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+.tag {
     background-color: #333;
     color: #fff;
 }
 .code-link {
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 12px;
-    display: inline-block;
-    padding: 5px 10px;
-    border-radius: 8px;
-    margin-top: 10px;
     background-color: #fff;
     color: #333;
+    font-weight: bold;
+    text-decoration: none;
     box-shadow: 0 0 0 1px #333;
 }
 .code-link:hover {
@@ -197,10 +209,4 @@ dialog img {
     font-size: 18px;
     line-height: 1;
     cursor: pointer;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    summary::after {
-        transition: none;
-    }
 }
