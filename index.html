@@ -3,46 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igor Iurevici — XR Software Developer</title>
+    <meta name="description" content="Igor Iurevici — software developer creating immersive XR experiences with Unity and OpenXR. Projects exhibited at Ars Electronica and PhotoVogue Festival.">
+    <link rel="canonical" href="https://igor-iurevici.github.io/">
     <meta property="og:title" content="Igor Iurevici">
     <meta property="og:site_name" content="igor-iurevici.github.io">
     <meta property="og:url" content="https://igor-iurevici.github.io">
-    <meta property="og:description" content="Hello world, I'm a software developer passionate about creating bizzare immersive experiences in virtual reality.">
+    <meta property="og:description" content="Hello world! I'm a software developer passionate about creating bizarre immersive experiences in virtual reality.">
     <meta property="og:image" content="https://igor-iurevici.github.io/images/profile.jpeg">
-    <meta property="og:image:width" content="400">
-    <meta property="og:image:height" content="400">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="1280">
     <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Igor Iurevici">
-    <meta name="twitter:description" content="Hello world, I'm a software developer passionate about creating bizzare immersive experiences in virtual reality.">
+    <meta name="twitter:description" content="Hello world! I'm a software developer passionate about creating bizarre immersive experiences in virtual reality.">
     <meta name="twitter:image" content="https://igor-iurevici.github.io/images/profile.jpeg">
-    <meta name="twitter:card" content="summary_large_image">
-    <title>Igor Iurevici</title>
     <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
     <link rel="manifest" href="/images/favicons/site.webmanifest">
-    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/styles.css">
-
-    <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
-    <script type="importmap">
-      {
-        "imports": {
-          "three": "https://unpkg.com/three/build/three.module.js",
-          "three/addons/": "https://unpkg.com/three/examples/jsm/"
-        }
-      }
-    </script>
+    <script src="/main.js" defer></script>
 </head>
 <body>
-    <script type="module" src="/main.js"></script>
+    <canvas id="bg" aria-hidden="true"></canvas>
     <div class="container">
         <header>
             <h1 class="title">Igor • Iurevici</h1>
-            <!-- yeah this is ugly :( -->
-            <div class="subsection" style="margin-top: -35px"></div>
             <hr class="underline">
         </header>
         <section class="about">
@@ -59,25 +49,25 @@
               The ones I'm most proud of.
             </p>
             <section class="subsection">
-                <h3 class="collapsible">UEs in VR</h3>
-                <div class="dropdown">
+                <details>
+                    <summary><h3>UEs in VR</h3></summary>
                     <div class="project-details">
                         <p>
                             UEs in VR explores the possibility of utilizing and improving the
                             <a href="https://dl.acm.org/doi/10.1145/2317956.2318008" target="_blank">User Enactments</a> design technique by emulating it in virtual reality. <br/>
-                            A smart home environment with realistic physics and interactions has been developed in order to explore the user perception of a 
+                            A smart home environment with realistic physics and interactions has been developed in order to explore the user perception of a
                             (simulated) pro-active AI system present in the house.
                         </p>
                     </div>
                     <div class="project-images">
-                        <img src="./images/uevr/environment.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/uevr/menu.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/uevr/screen.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/uevr/door.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/uevr/water.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/uevr/collect.png" alt="image" onclick="expandImage(this)">
+                        <button type="button" class="image-button"><img src="./images/uevr/environment.webp" alt="Smart home living and dining room in VR" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/uevr/menu.webp" alt="VR hand pointing at a floating menu with Smart Frames and Smart Kitchen options" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/uevr/screen.webp" alt="Smart fridge screen suggesting recipes from ingredients close to expiry" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/uevr/door.webp" alt="VR hand opening the smart fridge door" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/uevr/water.webp" alt="VR hand filling a pot with water at the kitchen sink" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/uevr/collect.webp" alt="Both VR hands inspecting a backpack in the bedroom" width="1279" height="960" loading="lazy" decoding="async"></button>
                     </div>
-                </div>
+                </details>
                 <div class="tag-container">
                     <a href="https://github.com/igor-iurevici/iurevici-igor-ue-in-vr" target="_blank" class="code-link">Code</a>
                     <span class="tag">Unity</span>
@@ -88,31 +78,31 @@
                 </div>
             </section>
             <section class="subsection">
-                <h3 class="collapsible">Divergences</h3>
-                <div class="dropdown">
+                <details>
+                    <summary><h3>Divergences</h3></summary>
                     <div class="project-details">
                         <p>
-                            <a href="https://www.divergences.it" target="_blank">Divergences</a> is an artistic work started by the visual artist 
-                            <a href="http://sassofederica.com" target="_blank">Federica Sasso</a> and sound designer 
-                            <a href="https://www.lucapagan.info" target="_blank">Luca Pagan</a>, with the collaboration of the 
-                            <a href="https://rehab.iit.it" target="_blank">Rehab Technology Lab</a> of 
+                            <a href="https://www.divergences.it" target="_blank">Divergences</a> is an artistic work started by the visual artist
+                            <a href="http://sassofederica.com" target="_blank">Federica Sasso</a> and sound designer
+                            <a href="https://www.lucapagan.info" target="_blank">Luca Pagan</a>, with the collaboration of the
+                            <a href="https://rehab.iit.it" target="_blank">Rehab Technology Lab</a> of the
                             <a href="https://www.iit.it/en-US/" target="_blank">Italian Institute of Technology</a>. <br/>
                             The test user with a prosthetic leg is immersed in an infinite virtual corridor.
                             This environment features four distinct settings with different lighting and surfaces (marble, water, moquette, grass). As the user walks on a treadmill, the virtual environment dynamically adapts to their movements.
                             For each setup the user experiences different footsteps sounds, which are triggered by pressure-detecting devices.
                             The virtual environment, empowered by the sound system, aims to explore the relationship between the body, sound impulses, and the digital world.<br/>
-                            An exhibition of the project occured at 
+                            An exhibition of the project occurred at
                             <a href="https://ars.electronica.art/festival/en/" target="_blank">Ars Electronica Festival</a> 2023.
-                      </p>
+                        </p>
                     </div>
                     <div class="project-images">
-                        <img src="./images/divergences/corridor_marble.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/divergences/corridor_water.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/divergences/corridor_moquette.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/divergences/corridor_grass.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/divergences/set_shooting.jpeg" alt="image" onclick="expandImage(this)">
+                        <button type="button" class="image-button"><img src="./images/divergences/corridor_marble.webp" alt="Infinite virtual corridor with marble floor and bright lighting" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/divergences/corridor_water.webp" alt="Corridor variant with a water surface under dim lighting" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/divergences/corridor_moquette.webp" alt="Corridor variant with dark carpet (moquette) floor" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/divergences/corridor_grass.webp" alt="Corridor variant with a grass floor" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/divergences/set_shooting.webp" alt="User with a prosthetic leg and VR headset walking on a treadmill, filmed by a robotic camera" width="1280" height="960" loading="lazy" decoding="async"></button>
                     </div>
-                </div>
+                </details>
                 <div class="tag-container">
                     <a href="https://github.com/igor-iurevici/Divergences" target="_blank" class="code-link">Code</a>
                     <span class="tag">Unity</span>
@@ -123,23 +113,23 @@
                 </div>
             </section>
             <section class="subsection">
-                <h3 class="collapsible">BoloFence</h3>
-                <div class="dropdown">
+                <details>
+                    <summary><h3>BoloFence</h3></summary>
                     <div class="project-details">
                         <p>
                             BoloFence is a concept of an Android touristic app for Bologna city.<br/>
                             The app recognizes the user mobility type (walk, bike or car) and accordingly triggers a notification when the user enters a specific area.<br/>
-                            A dashboard collects the user path data, preserving the privacy, and provides a ML clustering tool able to detect new high-flow areas.
+                            A dashboard collects the user path data, preserving privacy, and provides a ML clustering tool able to detect new high-flow areas.
                         </p>
                     </div>
                     <div class="project-images">
-                        <img src="./images/bolofence/dashboard1.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/bolofence/dashboard2.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/bolofence/app1.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/bolofence/app2.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/bolofence/notification.png" alt="image" onclick="expandImage(this)">
+                        <button type="button" class="image-button"><img src="./images/bolofence/dashboard1.webp" alt="BoloFence web dashboard with geofences drawn over a map of Bologna" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/bolofence/dashboard2.webp" alt="Dashboard highlighting high-flow areas detected by ML clustering" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/bolofence/app1.webp" alt="BoloFence Android app showing geofence-aware content" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/bolofence/app2.webp" alt="In-app alert shown when entering a geofenced area, with nearby points of interest" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/bolofence/notification.webp" alt="Android notification delivered when entering a geofenced area" width="1283" height="960" loading="lazy" decoding="async"></button>
                     </div>
-                </div>
+                </details>
                 <div class="tag-container">
                     <a href="https://github.com/igor-iurevici/BoloFence" target="_blank" class="code-link">Code</a>
                     <span class="tag">CodeIgniter</span>
@@ -151,28 +141,28 @@
                 </div>
             </section>
             <section class="subsection">
-                <h3 class="collapsible">Embodiment</h3>
-                <div class="dropdown">
+                <details>
+                    <summary><h3>Embodiment</h3></summary>
                     <div class="project-details">
                         <p>
-                            Embodiment is an avatar-based project, started by 
-                            <a href="http://sassofederica.com" target="_blank">Federica Sasso</a>, 
-                            that raise awareness of post-pandemic social difficulties. <br/>
-                            The user is familiarized with the new virtual body, while the 
-                            <a href="https://en.wikipedia.org/wiki/Liminal_space_(aesthetic)" target="_blank">Liminal Space</a> virtual environment 
+                            Embodiment is an avatar-based project, started by
+                            <a href="http://sassofederica.com" target="_blank">Federica Sasso</a>,
+                            that raises awareness of post-pandemic social difficulties. <br/>
+                            The user is familiarized with the new virtual body, while the
+                            <a href="https://en.wikipedia.org/wiki/Liminal_space_(aesthetic)" target="_blank">Liminal Space</a> virtual environment
                             fills with a crowd of people that gradually surrounds the user. <br/>
                             Highlights of the experience have been exhibited at the
                             <a href="https://www.vogue.com/photovogue/festival" target="_blank">PhotoVogue Festival</a> 2022, under the Antikythera name.
                         </p>
                     </div>
                     <div class="project-images">
-                        <img src="./images/embodiment/agents.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/embodiment/environment1.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/embodiment/environment2.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/embodiment/avatar.png" alt="image" onclick="expandImage(this)">
-                        <img src="./images/embodiment/exhibition.png" alt="image" onclick="expandImage(this)">
+                        <button type="button" class="image-button"><img src="./images/embodiment/agents.webp" alt="Crowd of virtual agents gradually surrounding the user" width="1289" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/embodiment/environment1.webp" alt="Empty liminal-space office environment with checkered floor" width="1288" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/embodiment/environment2.webp" alt="Top-down editor view of the triangular virtual environment" width="1260" height="958" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/embodiment/avatar.webp" alt="The user's virtual body (avatar) in T-pose" width="1280" height="960" loading="lazy" decoding="async"></button>
+                        <button type="button" class="image-button"><img src="./images/embodiment/exhibition.webp" alt="Embodiment installation with mannequin and screens at PhotoVogue Festival 2022" width="1280" height="960" loading="lazy" decoding="async"></button>
                     </div>
-                </div>
+                </details>
                 <div class="tag-container">
                     <a href="https://github.com/igor-iurevici/EmbodimentVR" target="_blank" class="code-link">Code</a>
                     <span class="tag">Unity</span>
@@ -184,18 +174,18 @@
                 </div>
             </section>
             <section class="subsection">
-                <h3 class="collapsible">Annotator</h3>
-                <div class="dropdown">
+                <details>
+                    <summary><h3>Annotator</h3></summary>
                     <div class="project-details">
                         <p>
                             A prototype of a document annotator for text classification developed during my internship at
-                            <a href="https://www.expert.ai" target="_blank">expert.ai</a>. </br>
+                            <a href="https://www.expert.ai" target="_blank">expert.ai</a>. <br/>
                             The web app aimed to improve the usability of the previous system and speed up the tagging process.
                         </p>
                     </div>
-                </div>
+                </details>
                 <div class="tag-container">
-                    <span class="code-link" style="pointer-events: none";><s>Code</s></span>
+                    <span class="code-link code-link-private" title="Source code is private">Private code</span>
                     <span class="tag">Vue.js</span>
                     <span class="tag">JavaScript</span>
                     <span class="tag">Vuex</span>
@@ -204,43 +194,16 @@
             </section>
         </section>
         <section class="contact">
-            <h2>Contacts</h2>
-            <a href="mailto:igor.iurevici95@gmail.com" target="_blank">Email</a> |
+            <h2>Contact</h2>
+            <a href="mailto:igor.iurevici95@gmail.com">Email</a> |
             <a href="https://linkedin.com/in/igor-iurevici" target="_blank">LinkedIn</a> |
             <a href="https://github.com/igor-iurevici" target="_blank">GitHub</a>
         </section>
-        <div class="image-overlay" id="imageOverlay">
-            <img src="" alt="Expanded Image" id="expandedImage">
-        </div>
     </div>
 
-    <script>
-        function expandImage(image) {
-            var imageOverlay = document.getElementById("imageOverlay");
-            var expandedImage = document.getElementById("expandedImage");
-
-            // Display the overlay and the clicked image
-            imageOverlay.style.display = "block";
-            expandedImage.src = image.src;
-
-            // Close the overlay when clicking on it
-            imageOverlay.onclick = function () {
-                imageOverlay.style.display = "none";
-            };
-        }
-        
-        var coll = document.getElementsByClassName("collapsible");
-        var i;
-
-        for (i = 0; i < coll.length; i++) {
-            coll[i].addEventListener("click", function() {
-                this.classList.toggle("active");
-                var content = this.nextElementSibling;
-                if (content.style.display === "block") {
-                    content.style.display = "none";
-                } else {
-                    content.style.display = "block";
-                }
-            });
-        } 
-    </script>
+    <dialog id="lightbox" aria-label="Expanded image">
+        <button type="button" class="lightbox-close" aria-label="Close image">✕</button>
+        <img alt="">
+    </dialog>
+</body>
+</html>
